@@ -11,23 +11,26 @@
 ```text
 JustTech-WebPages/
 ├── _headers                 # Cloudflare Pages / Workers 静态安全响应头
+├── app-ads.txt              # AdMob 全账号共用验证文件（同时挂载于 jinox.cc/app-ads.txt）
 ├── shared/
 │   ├── base.css             # 公共排版、响应与深浅色样式基线
 │   └── i18n.js              # 单 URL 中英切换与自动语言侦测
 └── burrowdoku/
     ├── theme.css            # Burrowdoku 暖森奶酪主题变量
     ├── assets/icon.png      # Burrowdoku App 图标
-    ├── privacy/index.html   # 隐私政策（中英同页）
+    ├── privacy/index.html   # 隐私政策（中英同页，含 AdMob / UMP / ATT）
     └── support/index.html   # 帮助与支持（中英同页）
 ```
 
-## 商店链接参考（部署至 `https://justtech.jinox.cc` 后）
+## 商店链接参考（部署至 `https://justtech.jinox.cc` 与 `https://jinox.cc/app-ads.txt`）
 
 | 平台 | 用途 | 推荐链接 |
 | :--- | :--- | :--- |
 | Google Play | 隐私政策（自动匹配系统语言） | `https://justtech.jinox.cc/burrowdoku/privacy/` |
+| Google Play / App Store | 开发者支持网站 | `https://justtech.jinox.cc/burrowdoku/support/` |
 | App Store（简体中文） | 隐私政策 / 支持 | `https://justtech.jinox.cc/burrowdoku/privacy/?lang=zh` / `.../support/?lang=zh` |
 | App Store（English） | Privacy Policy / Support | `https://justtech.jinox.cc/burrowdoku/privacy/?lang=en` / `.../support/?lang=en` |
+| Google AdMob | 广告验证文件（全项目共用） | `https://jinox.cc/app-ads.txt`（及 `https://justtech.jinox.cc/app-ads.txt`） |
 
 ## 新增下一个产品
 
