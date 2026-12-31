@@ -1,0 +1,28 @@
+/* JustHealth Botanical Sage & Calm Slate Theme Overrides */
+:root {
+  --bg: #f6f8f6;
+  --surface: #ffffff;
+  --surface-muted: #edf2ee;
+  --text: #1c2420;
+  --text-muted: #55645c;
+  --accent: #3d7a63;
+  --accent-hover: #2f6350;
+  --accent-soft: rgba(61, 122, 99, 0.12);
+  --border: rgba(28, 36, 32, 0.12);
+  --shadow: 0 10px 28px rgba(28, 36, 32, 0.06);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121514;
+    --surface: #1a1f1d;
+    --surface-muted: #242b28;
+    --text: #eef3f0;
+    --text-muted: #9fb0a7;
+    --accent: #68b899;
+    --accent-hover: #83cbb0;
+    --accent-soft: rgba(104, 184, 153, 0.16);
+    --border: rgba(238, 243, 240, 0.12);
+    --shadow: 0 12px 32px rgba(0, 0, 0, 0.36);
+  }
+}
